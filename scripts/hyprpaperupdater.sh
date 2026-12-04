@@ -28,7 +28,7 @@ pkill hyprpaper 2>/dev/null
 nohup hyprpaper &>/dev/null &
 hyprctl hyprpaper wallpaper ",$WALLPAPER"
 
-wal -i "$WALLPAPER" --cols16 -n
+wal --cols16 -i "$WALLPAPER" --cols16 -n
 
 pkill waybar 2>/dev/null
 nohup waybar &>/dev/null &
