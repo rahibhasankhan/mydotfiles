@@ -19,7 +19,7 @@
 
 	"battery":{
 		"format": "{capacity}%",
-		"tooltip-format": "{capacity}%",
+		"tooltip-format": "{capacity}%"
 
 	},
 
@@ -48,17 +48,18 @@
         	"interval": 2,
 			"tooltip-format-wifi": "{essid}",
 			"tooltip-format-disconnected": "Disconnected",
-			"on-click": "networkmanager_dmenu",
+			"on-click": "pkill -x lituus || lituus"
     },
     
      "pulseaudio": {
     		"format": " ",
     		"format-bluetooth": "(󰂰)",
     		"format-muted": "",
-        	"default": ["", " "]
+		"format-icons": {
+        	    "default": ["", " "]
     		},
     		"scroll-step": 3,
-    		"on-click": "pavucontrol",
+    		"on-click": "pkill -x lituus || lituus",
     		"ignored-sinks": ["Easy Effects Sink"]
 	},
     
